@@ -1,0 +1,31 @@
+# Arquivos grandes e appliances fornecidas pela disciplina
+/materiais/
+/*.pdf
+*.ova
+*.vdi
+*.vmdk
+*.vbox
+
+# Capturas e evidências podem conter tráfego, metadados ou parâmetros do laboratório
+/resultados/capturas/*
+!/resultados/capturas/.gitkeep
+/resultados/evidencias/*
+!/resultados/evidencias/.gitkeep
+*.pcap
+*.pcapng
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.ovpn
+**/priv
+**/private*
+
+# Metadados locais de ferramentas
+/.agents/
+/.codex/
